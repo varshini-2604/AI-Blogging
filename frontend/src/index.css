@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the project */
+body { @apply bg-white; }
+
+.container { max-width: 1100px; }
